@@ -1,0 +1,38 @@
+[
+    {
+        "_type": "user_config",
+        "username": "viveknr"
+    },
+    {
+        "name": "mpm_learning",
+        "path": "F:\\persnola_projects\\mpm_learning"
+    },
+    {
+        "name": "paradise",
+        "path": "F:\\jobs\\paradise"
+    },
+    {
+        "name": "fliprnd",
+        "path": "D:\\fliprnd"
+    },
+    {
+        "name": "tom",
+        "path": "F:\\jobs\\tom\\tom"
+    },
+    {
+        "name": "render",
+        "path": "D:\\render"
+    },
+    {
+        "name": "test_render",
+        "path": "D:\\test_render"
+    },
+    {
+        "name": "abc",
+        "path": "E:\\abc"
+    },
+    {
+        "name": "pipe_testing",
+        "path": "D:\\pipe_testing"
+    }
+]

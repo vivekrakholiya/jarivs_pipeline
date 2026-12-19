@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Nuke",
+        "path": "C:\\Program Files\\Nuke15.0v4\\Nuke15.0.exe",
+        "icon": ""
+    },
+    {
+        "name": "Houdini",
+        "path": "C:\\Program Files\\Side Effects Software\\Houdini 20.5.278\\bin\\houdini.exe",
+        "icon": ""
+    },
+    {
+        "name": "Blender",
+        "path": "C:\\Program Files\\Blender Foundation\\Blender 5.2\\blender.exe",
+        "icon": ""
+    }
+]
